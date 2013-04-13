@@ -1,8 +1,8 @@
-Creates a normal map from the source heightmap
+Creates a normal map of the source heightmap `-map`
 
 ## Options
 
-* `-shadows`: creates a normal map with faked shadows.
+* `-shadows`: creates a normal map with [faked shadows](http://oblivion.nexusmods.com/mods/41243).
 
 ## Values
 
