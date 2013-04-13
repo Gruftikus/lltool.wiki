@@ -8,8 +8,8 @@ Creates a map and allocates the required memory
 
 * `-name`: the name of the map
 * `-widthx`, `-widthy`: the dimensions of the map in pixel.
-* `-x1`, `-y1`, `-x2`, `-y2`: the world coordinates of the lower left and upper right corner of the map.
-* `-zscale`: scale of the z-axis, i.e. scale of the discrete map height (of the bitmap) and the z-axis in world coordinates
+* `-x1`, `-y1`, `-x2`, `-y2`: the coordinates (in game units) of the lower left and upper right corner of the map.
+* `-zscale`: scale of the z-axis, i.e. scale of the discrete map height (of the bitmap) and the z-axis in game units
 
 ## Examples
 
