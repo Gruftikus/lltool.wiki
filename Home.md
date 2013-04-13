@@ -4,8 +4,9 @@
 
 ## Map commands
 
-Map command always needs a (source) map, which can be defined using the option `-map`. If `-map` is not used, the map `heightmap` is used as a default
+Map command always needs a (source) map, which can be defined using the option `-map`. If `-map` is not defined, the map `heightmap` is used as a default
 
+* [CreateMap](CreateMap)
 * [CreateNormalMap](CreateNormalMap)
 * [ExportMap](ExportMap)
 
