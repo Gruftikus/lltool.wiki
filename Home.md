@@ -4,20 +4,20 @@
 
 ## Region selections
 
-* [SelectAll](SelectAll)
+* [SelectAll](SelectAll) [makes a selection]
 
 ## Map handling and administration
 
 Map command always needs a (source) map, which can be defined using the option `-map`. If `-map` is not defined, the map `heightmap` is used as a default
 
 * [CreateMap](CreateMap)
-* [CreateNormalMap](CreateNormalMap)
-* [ExportMap](ExportMap)
+* [CreateNormalMap](CreateNormalMap) [selection]
+* [ExportMap](ExportMap) [selection]
 
 ## Map manipulation
 
-* [SetHeight](SetHeight)
+* [SetHeight](SetHeight) [selection]
 
 ## Iterators
 
-* [QuadIterator](QuadIterator)
+* [QuadIterator](QuadIterator) [makes a selection]
