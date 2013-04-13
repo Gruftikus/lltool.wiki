@@ -17,6 +17,8 @@ Map command always needs a (source) map, which can be defined using the option `
 ## Map manipulation
 
 * [SetHeight](SetHeight) [selection]
+* [FillColorMap](FillColorMap) [entire map]
+* [DiamondSquare](DiamondSquare)
 
 ## Iterators
 
