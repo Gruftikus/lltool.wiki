@@ -1,4 +1,4 @@
-[The batch syntax][batch]
+[The batch syntax](wiki/batch)
 
 # Commands
 
