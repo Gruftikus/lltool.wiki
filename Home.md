@@ -4,7 +4,7 @@
 
 ## Region selections
 
-* [SelectAll](wiki/SelectAll) [makes a selection]
+* [SelectAll](wiki/SelectAll)
 
 ## Map handling and administration
 
