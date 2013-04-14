@@ -22,6 +22,10 @@ Map command always needs a (source) map, which can be defined using the option `
 * [MakeDerivatives](wiki/MakeDerivatives) [entire map]
 * [DiamondSquare](wiki/DiamondSquare)
 
+## Vertex placement
+
+* [SetVertex](wiki/SetVertex)
+
 ## Iterators
 
 * [QuadIterator](wiki/QuadIterator) [makes a selection]
