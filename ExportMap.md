@@ -1,6 +1,6 @@
 Exports the map `-map` to a bitmap
 
-## Options
+## Flags
 
 * `-compress`: uses a compression tool as defined by the variable `_dds_tool`
 
