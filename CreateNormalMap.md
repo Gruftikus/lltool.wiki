@@ -6,6 +6,7 @@ Creates a normal map of the source heightmap `-map`
 
 ## Values
 
-* `-name`: the name of the normal map.
-* `-boost`: elongates the z-axis by a factor
-* `-northboost`: enhances the "north flip option" of the faked shadows
+* `-map` [optional]: the source map name.
+* `-name` [optional]: the name of the normal map. If not defined, the name of the source map + `_normal` is used.
+* `-boost` [optional, default is 1.0]: elongates the z-axis by a factor
+* `-northboost` [optional, default is 1.0]: enhances the "north flip option" of the faked shadows
