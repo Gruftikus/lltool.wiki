@@ -8,6 +8,6 @@ Flattens the selected map `-map`.
 
 ## Values
 
-* `-map` [optional]: the source map name.
+* `-map` [optional, default=`_heightmap`]: the source map name.
 * `-name` [optional]: the name of the resulting filtered map (ignored if `-overwrite` is used). If not defined, the source map name + `_filtered` is used.
 * `-n`: radius of the flattening. Computing time goes quadratically with `-n`.
