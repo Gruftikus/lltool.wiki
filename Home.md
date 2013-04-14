@@ -19,6 +19,7 @@ Map command always needs a (source) map, which can be defined using the option `
 * [SetHeight](wiki/SetHeight) [selection]
 * [FillColorMap](wiki/FillColorMap) [entire map]
 * [Filter](wiki/Filter) [entire map]
+* [MakeDerivative](wiki/MakeDerivative) [entire map]
 * [DiamondSquare](wiki/DiamondSquare)
 
 ## Iterators
