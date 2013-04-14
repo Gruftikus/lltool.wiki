@@ -10,7 +10,7 @@
 
 Map command always needs a (source) map, which can be defined using the option `-map`. If `-map` is not defined, the map `heightmap` is used as a default
 
-* [CreateMap][CreateMap]
+* [CreateMap](CreateMap.md)
 * [CreateNormalMap][CreateNormalMap] [selection]
 * [ExportMap][ExportMap] [selection]
 
