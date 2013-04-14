@@ -6,6 +6,6 @@ Exports the map `-map` to a bitmap
 
 ## Values
 
-* `-map` [optional]: the source map name.
-* `-filename`: the name of the bitmap (with the suffix)
-* `-depth`: the depth of the bitmap, either 24 or 32
+* `-map` [optional, default=`_heightmap`]: the source map name.
+* `-filename` [optional, default=`map.bmp`]: the name of the bitmap (with the suffix).
+* `-depth` [optional, default=24]: the depth of the bitmap, either 24 or 32.
