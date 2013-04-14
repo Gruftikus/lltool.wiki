@@ -24,6 +24,7 @@
 
 * [SetVertex](wiki/SetVertex)
 * [ReadDataFile](wiki/ReadDataFile)
+* [SetGrid](wiki/SetGrid)
 * [SetAlgVertices](wiki/SetAlgVertices)
 
 ## Iterators
