@@ -1,0 +1,17 @@
+Places automatically a number of vertex points in the selected region by using the [Monte Carlo Method](http://en.wikipedia.org/wiki/Monte_Carlo_method). This means, a density defined by an algorithm collection is converted into a density of vertex points.
+
+## Flags
+
+* `-max`: if enabled, the number of vertices in the selected region will be filled until `-n` is reached.
+
+## Values
+
+* `-map` [optional, default=`_heightmap`]: name of the map.
+* `-n`: number of vertices to be placed, or number of vertices in the region.
+* `-alg` [optional, default=`_heightmap_alg`]: algorithm collection to define the density matrix.
+
+## Global variables 
+
+* `_mindistance`: minimal distance between 2 vertices which will not fall below.
+* `_cellsize_x`, `_cellsize_y`: the cellsize grid. If the variable is positive, `_mindistance` will be kept also for the grid lines of the defined cells.
+
