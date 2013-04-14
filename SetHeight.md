@@ -1,9 +1,10 @@
 Sets the height on the selected map region to a fixed value.
 
-## Options
+## Flags
 
 * `-usegameunits`: the height is defined in game units (otherwise in raw map units)
 
 ## Values
 
+* `-map` [optional]: the source map name.
 * `-z`: the height
