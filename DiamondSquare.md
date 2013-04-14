@@ -2,8 +2,8 @@ Applies the [diamond square algorithm](http://en.wikipedia.org/wiki/Diamond-squa
 
 ## Values
 
-* `-map`: name of the map to be extended
-* `-alg`: name of the algorithm collection
+* `-map` [optional, default=`_heightmap`]: name of the map to be extended
+* `-alg` [optional]: name of the algorithm collection
 * `-range`: dynamic range of the delta
 * `-offset` [optional, default 0.0]: shifts the delta range by a fraction. `-offset=1.0` will only shift the height points up, `-offset=-1.0` down.
 
