@@ -6,5 +6,6 @@ Exports the map `-map` to a bitmap
 
 ## Values
 
+* `-map` [optional]: the source map name.
 * `-filename`: the name of the bitmap (with the suffix)
 * `-depth`: the depth of the bitmap, either 24 or 32
