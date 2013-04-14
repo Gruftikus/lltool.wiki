@@ -11,6 +11,11 @@
 * [CreateMap](wiki/CreateMap)
 * [CreateNormalMap](wiki/CreateNormalMap) [selection]
 * [ExportMap](wiki/ExportMap) [selection]
+* CopyMap [todo]
+* MoveMap [todo]
+* AddMap [todo]
+* SubstractMap [todo]
+* DeleteMap [todo]
 
 ## Map manipulation
 
