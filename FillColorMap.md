@@ -2,5 +2,5 @@ Fills the color map `-map` with algorithm-dependent color tones. Each of the bas
 
 ## Values
 
+* `-map` [optional]: the source map name.
 * `-algblue`, `-algred`, `-alggreen`, `-algalpha`: defines the names of the color algorithm collections.
-
