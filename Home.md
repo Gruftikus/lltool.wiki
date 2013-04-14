@@ -23,6 +23,7 @@
 ## Vertex placement
 
 * [SetVertex](wiki/SetVertex)
+* [SetAlgVertices](wiki/SetAlgVertices)
 
 ## Iterators
 
