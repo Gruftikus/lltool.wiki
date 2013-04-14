@@ -6,5 +6,5 @@ Sets the height on the selected map region to a fixed value.
 
 ## Values
 
-* `-map` [optional]: the source map name.
+* `-map` [optional, default=`_heightmap`]: the source map name.
 * `-z`: the height
