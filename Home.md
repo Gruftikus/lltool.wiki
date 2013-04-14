@@ -30,6 +30,7 @@
 * [SetVertex](wiki/SetVertex)
 * [ReadDataFile](wiki/ReadDataFile)
 * [SetGrid](wiki/SetGrid)
+* [SetGridBorder](wiki/SetGridBorder)
 * [SetAlgVertices](wiki/SetAlgVertices)
 
 ## Iterators
