@@ -33,6 +33,10 @@
 * [SetGridBorder](wiki/SetGridBorder)
 * [SetAlgVertices](wiki/SetAlgVertices)
 
+## Algorithms
+
+* [AlgLayer](wiki/AlgLayer)
+
 ## Iterators
 
 * [QuadIterator](wiki/QuadIterator) [makes a selection]
