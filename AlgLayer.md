@@ -1,0 +1,1 @@
+Defines a constant value inside a layer between z1 and z2, and another one outside
