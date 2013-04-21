@@ -9,3 +9,10 @@ Defines a constant value inside a layer between z1 and z2, and another one outsi
 
 ## Example
 
+    CreateMap -widthx=2000 -widthy=2000 -x1=-10000.0 -y1=-10000.0 -x2=10000.0 -y2=10000.0 -zscale=1
+    AlgEquation -alg=eq -equation="x"
+    SetHeight -z=-1000 -alg=eq
+    ...
+    AlgLayer -zmin=-5000 -zmax=5000 -insideval=1 -outsideval=0.2
+
+![example](https://lh6.googleusercontent.com/-q6Em5N5eFiI/UXN3h2iXbKI/AAAAAAAAAbo/uNlZlzPK70s/s921/alglayer.jpg)
