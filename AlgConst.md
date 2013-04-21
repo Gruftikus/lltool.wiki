@@ -1,0 +1,1 @@
+Just a constant, i.e. =1
