@@ -12,4 +12,8 @@ This command can be used to improve the quality of mountain peaks. In a first st
 * `-radius`: the radius
 * `-scanradius`: distance of scanning.
 
+## Examples
 
+    AlgPeakFinder -radius=1500 -scanradius=2000 -lowest=0 -insideval=1 -outsideval=0.30
+
+![example](https://lh5.googleusercontent.com/-VB-7V7FQu3I/UXPWbv0jf4I/AAAAAAAAAdI/36kJGqdBh_8/s921/algpeakfinder.jpg)
