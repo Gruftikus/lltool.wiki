@@ -39,6 +39,8 @@ The common options (-add and -multiply) and the calculation of values of chained
 
 * [AlgLayer](wiki/AlgLayer)
 * [AlgLinear](wiki/AlgLinear)
+* [AlgFirstOrder](wiki/AlgFirstOrder)
+* [AlgSecondOrder](wiki/AlgSecondOrder)
 
 ## Iterators
 
