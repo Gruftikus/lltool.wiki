@@ -36,7 +36,9 @@
 ## Algorithms
 
 The common options (-add and -multiply) and the calculation of values of chained algorithms are explained on the [basic algorithm page](wiki/AlgBasics)
+
 * [AlgLayer](wiki/AlgLayer)
+* [AlgLinear](wiki/AlgLinear)
 
 ## Iterators
 
