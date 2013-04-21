@@ -45,7 +45,7 @@ The common options (-add and -multiply) and the calculation of values of chained
 * [AlgPeakFinder](wiki/AlgPeakFinder)
 * [AlgEquation](wiki/AlgEquation) [M$ version only]
 
-See also the [comparison of different algorithms](wiki/AlgosCompared).
+See also the [comparison of different algorithms](wiki/Comparisons of algorithms).
 
 ## Iterators
 
