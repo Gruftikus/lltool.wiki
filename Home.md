@@ -49,3 +49,7 @@ The common options (-add and -multiply) and the calculation of values of chained
 ## Iterators
 
 * [QuadIterator](wiki/QuadIterator) [makes a selection]
+
+# Acknowledgements
+
+[An extensible math expression parser with plug-ins (MTParser)](http://www.codeproject.com/Articles/7335/An-extensible-math-expression-parser-with-plug-ins) by Mathieu Jacques
