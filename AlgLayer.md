@@ -1,4 +1,4 @@
-Defines a constant value inside a layer between z1 and z2, and another one outside
+Defines a constant value inside a layer between `-zmin` and `-zmax`, and another one outside of the defined layer.
 
 ## Values
 
