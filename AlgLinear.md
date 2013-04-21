@@ -1,4 +1,4 @@
-Defines a linear value between `zmin` and `zmax`. The density is `zminva`l at `zmin` and below, and `zmaxva`l at `zmax` and above.
+Defines a linear value between `zmin` and `zmax`. The density is `zminval` at `zmin` and below, and `zmaxva`l at `zmax` and above.
 
 ## Values
 
