@@ -10,7 +10,7 @@ Sections are followed by a list of commands. Each command might be followed by o
 
 ## Conditions
 
-The batch file syntax supports flags, which can be used to control the runtime behavior of the batch execution. The flags can be defined in the lltool command line with the -f argument. 
+The batch file syntax supports flags, which can be used to control the runtime behavior of the batch execution. The flags can be defined in the lltool command line with the -f argument. If values are assigned to flags, they can be used as global variables.
 
 Each command might be preceded by a test on a flag condition, which is invoked by an “@” followed by the flag itself. A simple test on the validity of a flag is:
 
@@ -32,7 +32,7 @@ Flags can be defined (and changed by the command [SetFlag](SetFlag)):
 
     SetFlag -name=flag1 -value=blabla
 
-Flag can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. 
+Flags (as variables) can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. 
 
 To unselect a flag, one can use:
 
