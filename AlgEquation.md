@@ -2,7 +2,9 @@ This class provides a generic function based on any equation. The class is based
 
 The input to any equation are the coordinates in (x,y), these coordinates can be used in any expression.
 
-## Values
+## Options
+
+### Values
 
 * `-equation`: the equation defined as a string.
 
