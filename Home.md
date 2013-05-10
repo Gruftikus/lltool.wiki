@@ -33,6 +33,7 @@ Some of the commands below (marked below with [selection]) work only on a define
 * [ReadDataFile](wiki/ReadDataFile)
 * [SetGrid](wiki/SetGrid)
 * [SetGridBorder](wiki/SetGridBorder)
+* [SetAtGridLine](wiki/SetAtGridLine)
 * [SetAlgVertices](wiki/SetAlgVertices): sets Monte-Carlo points based on algorithms
 
 ## Algorithms
