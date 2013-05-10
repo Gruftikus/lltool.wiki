@@ -1,6 +1,8 @@
 Defines a linear value between `zmin` and `zmax`. The density is `zminval` at `zmin` and below, and `zmaxva`l at `zmax` and above.
 
-## Values
+## Options
+
+### Values
 
 * `-zmin`: lower boundary(in world units)
 * `-zmax`: upper boundary(in world units)
