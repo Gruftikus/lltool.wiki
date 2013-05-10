@@ -10,7 +10,7 @@ Sections are followed by a list of commands. Each command might be followed by o
 
 ## Conditions
 
-The batch file syntax supports flags (i.e. variables), which can be used to control the runtime behavior of the batch execution. The flags can be defined in the lltool command line with the -f argument.
+The batch file syntax supports flags, which can be used to control the runtime behavior of the batch execution. The flags can be defined in the lltool command line with the -f argument. 
 
 Each command might be preceded by a test on a flag condition, which is invoked by an “@” followed by the flag itself. A simple test on the validity of a flag is:
 
