@@ -1,5 +1,7 @@
 This command can be used to improve the quality of mountain peaks. In a first step, each circle with the radius scanradius the highest point is scanned. Once the highest point has been identified, the density will be set to `insideval` in a circle with the defined `radius` around this peak, and to `outsideval` around this circle. This is repeated for each point found in the selected region.
 
+For common option see the [basic algorithm page](Algorithm Basics). The default map name is `_heightmap`.
+
 ## Options
 
 ### Boolean
