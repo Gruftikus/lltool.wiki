@@ -2,9 +2,11 @@ Creates a map and allocates the required memory
 
 ## Options
 
+### Boolean
+
 * `-even`: the grid of the map is defined to be even (if not defined, the map is uneven)
 
-## Values
+### Values
 
 * `-name` [optional, default=`_heightmap`]: the name of the new map.
 * `-widthx`, `-widthy`: the dimensions of the map in pixel.
