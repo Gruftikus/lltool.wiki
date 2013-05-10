@@ -1,10 +1,12 @@
 Creates a normal map of the source heightmap `-map`
 
-## Flags
+## Options
+
+### Boolean
 
 * `-shadows`: creates a normal map with [faked shadows](http://oblivion.nexusmods.com/mods/41243).
 
-## Values
+### Values
 
 * `-map` [optional]: the source map name.
 * `-name` [optional]: the name of the normal map. If not defined, the name of the source map + `_normal` is used.
