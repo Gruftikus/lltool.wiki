@@ -1,6 +1,8 @@
 Iterates over the quad tree which is assigned to the map `-map`
 
-## Values
+## Options
+
+### Values
 
 * `-map` [optional, default=`_heightmap`]: the map name.
 * `-level` [optional, default=0]: use the selected level for iteration.
