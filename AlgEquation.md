@@ -2,6 +2,8 @@ This class provides a generic function based on any equation. The class is based
 
 The input to any equation are the coordinates in (x,y), these coordinates can be used in any expression.
 
+For common option see the [basic algorithm page](Algorithm Basics). 
+
 ## Options
 
 ### Values
