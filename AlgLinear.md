@@ -1,5 +1,7 @@
 Defines a linear value between `zmin` and `zmax`. The density is `zminval` at `zmin` and below, and `zmaxva`l at `zmax` and above.
 
+For common option see the [basic algorithm page](Algorithm Basics). 
+
 ## Options
 
 ### Values
