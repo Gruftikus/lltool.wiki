@@ -51,10 +51,24 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 * [QuadIterator](wiki/QuadIterator) [makes a selection]
 
-# Acknowledgements
+## Acknowledgements
+
+### Software
 
 [An extensible math expression parser with plug-ins (MTParser)](http://www.codeproject.com/Articles/7335/An-extensible-math-expression-parser-with-plug-ins) by Mathieu Jacques
 
 [Triangle](http://www.cs.cmu.edu/~quake/triangle.html): "Engineering a 2D Quality Mesh Generator and Delaunay Triangulator", in "Applied Computational Geometry: Towards Geometric Engineering" (Ming C. Lin and Dinesh Manocha, editors), volume 1148 of Lecture Notes in Computer Science, pages 203-222, Springer-Verlag, Berlin, May 1996" by J. R. Shewchuk
 
+### Tools
+
 [Mesh Viewer](http://mview.sourceforge.net/) by Helmut Cantzler
+
+### Literature
+
+P. Pourke, "Triangulate: Efficient Triangulation Algorithm Suitable for Terrain Modelling", Presented at Pan Pacific Computer Conference, Beijing, China. January 1989, see link: http://paulbourke.net/papers/triangulate/
+
+A. James Stewart, "Tunneling for Triangle Strips in Continuous "Level-of-Detail Meshes", Published in: Proceedings GRIN'01
+
+M. B. Porcu, and R. Scateni, "An Iterative Stripification Algorithm Based on Dual Graph Operations", EUROGRAPHICS 2003
+
+M. B. Porcu, N. Sanna and R. Scateni, "Efficiently keeping an optimal stripification over a CLOD mesh", The Journal of WSCG, Vol.13
