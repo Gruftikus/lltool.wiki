@@ -1,6 +1,8 @@
 Sets vertices at the border of the map with a defined grid.
 
-## Values
+## Options
+
+### Values
 
 * `-map` [optional, default=`_heightmap`]: name of the map.
 * `-x`: grid in x-direction, at the left and right border.
