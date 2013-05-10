@@ -1,6 +1,8 @@
 Defines a constant value inside a layer between `-zmin` and `-zmax`, and another one outside of the defined layer.
 
-## Values
+## Options
+
+### Values
 
 * `-zmin`: lower boundary of the layer (in world units)
 * `-zmax`: upper boundary of the layer (in world units)
