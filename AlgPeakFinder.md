@@ -6,7 +6,7 @@ This command can be used to improve the quality of mountain peaks. In a first st
 
 * `-linear`: use a linear interpolation between `insideval` and `outsideval` instead of fixed values.
 
-## Values
+### Values
 
 * `-lowest`: No scan below this height.
 * `-insideval`: value inside the `radius` (or at the peak if `-linear` is used)
