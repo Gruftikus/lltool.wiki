@@ -1,4 +1,4 @@
-Unselects, set or changes flag values.
+Unselects, set or changes flags or global variables.
 
 ## Options
 
@@ -10,7 +10,7 @@ Unselects, set or changes flag values.
 * `-name`: the name of the flag
 * `-value` [optional]: the value of the flag. If not used, the flag is used on boolean mode only.
 
-# `SetFlag` in iterator mode
+## `SetFlag` in iterator mode
 
 If the value is surrounded by curly brackets, it is evaluated as a comma-separated array with single elements.:
 
