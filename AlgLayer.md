@@ -1,5 +1,7 @@
 Defines a constant value inside a layer between `-zmin` and `-zmax`, and another one outside of the defined layer.
 
+The default map name is `_heightmap`.
+
 ## Options
 
 ### Values
