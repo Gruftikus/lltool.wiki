@@ -4,6 +4,8 @@
 
 ## Region selections
 
+Some of the commands below (marked below with [selection]) work only on a defined part of the map.
+
 * [SelectAll](wiki/SelectAll)
 
 ## Map handling and administration
