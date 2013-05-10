@@ -1,10 +1,12 @@
 Places automatically a number of vertex points in the selected region by using the [Monte Carlo Method](http://en.wikipedia.org/wiki/Monte_Carlo_method). This means, a density defined by an algorithm collection is converted into a density of vertex points.
 
-## Flags
+## Options
+
+### Boolean
 
 * `-max`: if enabled, the number of vertices in the selected region will be filled until `-n` is reached.
 
-## Values
+### Values
 
 * `-map` [optional, default=`_heightmap`]: name of the map.
 * `-n`: number of vertices to be placed, or number of vertices in the region.
