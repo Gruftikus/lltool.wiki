@@ -14,18 +14,30 @@ The batch file syntax supports flags (i.e. variables), which can be used to cont
 
 Each command might be preceded by a test on a flag condition, which is invoked by an “@” followed by the flag itself. A simple test on the validity of a flag is:
 
-@flagname MyCommand...
+    @flagname MyCommand...
 
 A test on a disabled flag is (negation) is indicated by an additional “!”, like:
 
-@!flagname MyCommand...
+    @!flagname MyCommand...
 
 The test on a specific value of a flag can be realized as follows:
 
-@flagname=value MyCommand...
+    @flagname=value MyCommand...
 
 Flags can be combined, like:
 
-@flag1 @flag2 .....
+    @flag1 @flag2 .....
 
-Flag can also be used in commands: a flag with the name “flag1” can be used with a “$” (like in a unix shell script): “$flag1” will be exchanged by the value of the flag. Therefore, to use a real “$”, it must be preceded by a backslash: “\$”.
+Flags can be defined (and changed by the command [SetFlag](SetFlag)):
+
+    SetFlag -name=flag1 -value=blabla
+
+Flag can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. 
+
+To unselect a flag, one can use:
+
+    SetFlag -name=flag1 -unselect
+
+Therefore, to use a real `$`, it must be preceded by a backslash: `\$`.
+
+
