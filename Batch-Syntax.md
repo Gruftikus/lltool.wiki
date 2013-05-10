@@ -1,0 +1,31 @@
+The batch files are normal text files (like shell scripts or bat-files), therefore any text editor can be used for creating and changing these files. Comments might be added to the batch file by “;” (like in W$-ini-files) or with “#” (like in unix).
+
+The batch file is structured in sections, marked in squared brackets:
+
+    [sectionname]
+
+The part which is read by lltool is by default marked with [lltool]. This can be changed by the command line (option: TODO). 
+
+Sections are followed by a list of commands. Each command might be followed by options. Each option starts with “-” and is optionally assigned to a value with “=”. The value itself can be included in quotation marks, this must be done if the value includes spaces (like `-name=”a b c”`).
+
+## Conditions
+
+The batch file syntax supports flags (i.e. variables), which can be used to control the runtime behavior of the batch execution. The flags can be defined in the lltool command line with the -f argument.
+
+Each command might be preceded by a test on a flag condition, which is invoked by an “@” followed by the flag itself. A simple test on the validity of a flag is:
+
+@flagname MyCommand...
+
+A test on a disabled flag is (negation) is indicated by an additional “!”, like:
+
+@!flagname MyCommand...
+
+The test on a specific value of a flag can be realized as follows:
+
+@flagname=value MyCommand...
+
+Flags can be combined, like:
+
+@flag1 @flag2 .....
+
+Flag can also be used in commands: a flag with the name “flag1” can be used with a “$” (like in a unix shell script): “$flag1” will be exchanged by the value of the flag. Therefore, to use a real “$”, it must be preceded by a backslash: “\$”.
