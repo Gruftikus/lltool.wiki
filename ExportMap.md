@@ -1,10 +1,12 @@
 Exports the map `-map` to a bitmap
 
-## Flags
+## Options
+
+### Boolean
 
 * `-compress`: uses a compression tool as defined by the variable `_dds_tool`
 
-## Values
+### Values
 
 * `-map` [optional, default=`_heightmap`]: the source map name.
 * `-filename` [optional, default=`map.bmp`]: the name of the bitmap (with the suffix).
