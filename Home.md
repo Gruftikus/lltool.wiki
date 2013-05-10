@@ -31,7 +31,7 @@
 * [ReadDataFile](wiki/ReadDataFile)
 * [SetGrid](wiki/SetGrid)
 * [SetGridBorder](wiki/SetGridBorder)
-* [SetAlgVertices](wiki/SetAlgVertices)
+* [SetAlgVertices](wiki/SetAlgVertices): sets Monte-Carlo points based on algorithms
 
 ## Algorithms
 
