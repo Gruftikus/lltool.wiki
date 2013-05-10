@@ -44,6 +44,7 @@ The common options (`-add`, `-multiply` and `-alg`) and the calculation of value
 * [AlgConst](wiki/AlgConst)
 * [AlgLayer](wiki/AlgLayer)
 * [AlgLinear](wiki/AlgLinear)
+* [AlgRadial](wiki/AlgRadial)
 * [AlgFirstOrder](wiki/AlgFirstOrder)
 * [AlgSecondOrder](wiki/AlgSecondOrder)
 * [AlgPeakFinder](wiki/AlgPeakFinder)
