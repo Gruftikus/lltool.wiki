@@ -54,3 +54,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 # Acknowledgements
 
 [An extensible math expression parser with plug-ins (MTParser)](http://www.codeproject.com/Articles/7335/An-extensible-math-expression-parser-with-plug-ins) by Mathieu Jacques
+
+[Triangle](http://www.cs.cmu.edu/~quake/triangle.html): "Engineering a 2D Quality Mesh Generator and Delaunay Triangulator", in "Applied Computational Geometry: Towards Geometric Engineering" (Ming C. Lin and Dinesh Manocha, editors), volume 1148 of Lecture Notes in Computer Science, pages 203-222, Springer-Verlag, Berlin, May 1996" by J. R. Shewchuk
+
+[Mesh Viewer](http://mview.sourceforge.net/) by Helmut Cantzler
