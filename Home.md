@@ -35,7 +35,11 @@
 
 ## Algorithms
 
-The common options (-add and -multiply) and the calculation of values of chained algorithms are explained on the [basic algorithm page](wiki/AlgBasics)
+Create algorithm chains:
+
+* [CreateAlgCollection](wiki/CreateAlgCollection)
+
+The common options (`-add`, `-multiply` and `-alg`) and the calculation of values of chained algorithms are explained on the [basic algorithm page](wiki/Algorithm Basics)
 
 * [AlgConst](wiki/AlgConst)
 * [AlgLayer](wiki/AlgLayer)
