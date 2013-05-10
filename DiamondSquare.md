@@ -1,6 +1,8 @@
 Applies the [diamond square algorithm](http://en.wikipedia.org/wiki/Diamond-square_algorithm) for map extension and landscape creation. An algorithm collection can be used to modulate the dynamic range of the delta and therefore allows to define the basic land properties.
 
-## Values
+## Options
+
+### Values
 
 * `-map` [optional, default=`_heightmap`]: name of the map to be extended
 * `-alg` [optional]: name of the algorithm collection
