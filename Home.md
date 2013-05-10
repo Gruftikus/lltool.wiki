@@ -49,6 +49,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 ## Iterators
 
+* [SetFlag](wiki/SetFlag)
 * [QuadIterator](wiki/QuadIterator) [makes a selection]
 
 ## Acknowledgements
