@@ -1,6 +1,8 @@
 Sets vertices at a defined grid.
 
-## Values
+## Options
+
+### Values
 
 * `-map` [optional, default=`_heightmap`]: name of the map.
 * `-x`, `-y`: 
