@@ -40,4 +40,10 @@ To unselect a flag, one can use:
 
 Therefore, to use a real `$`, it must be preceded by a backslash: `\$`.
 
+## Iterators
 
+Some of the commands work as iterators, which means that the command (or block) after is executed multiple times. This feature is used to form loops (e.g. looping over quads or regions of the map)
+
+## Blocks
+
+Commands can be nested in curly brackets (like in C or C++).
