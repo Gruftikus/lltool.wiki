@@ -13,6 +13,10 @@ until the maximal height difference falls below a defined value.
 
 * `_mindistance`: minimal distance to the grid nodes.
 
+## Related Commands
+
+See also [SplitAtGrid](SplitAtGrid).
+
 ## Detailed Explanation
 
 Let us assume that a grid has already been set. In this case, the 2 grid vertex points are connected via a mesh line:
@@ -26,7 +30,6 @@ The SetAtGridLine seeks now along this line and looks for the maximal distance o
 As it can be seen in this example, the left new section is already filled by the keepout distance. The right one still has some room left for a new node. Under the condition that the terrain is still below the mesh line (larger than `max`), the section is divided again:
 
 ![example](https://lh5.googleusercontent.com/-ncx_EBy-1Yc/UY1PphRlOhI/AAAAAAAAI-A/LQb2ACyDosw/s921/wall_remover_3.jpg).
-
 
 
 
