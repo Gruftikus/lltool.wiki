@@ -62,6 +62,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 ## Triangle Manipulation
 
+* [SplitAt](wiki/SplitAt)
 * [SplitAtGrid](wiki/SplitAtGrid)
 
 ## Acknowledgements
