@@ -1,6 +1,6 @@
 Sets vertex points at a specific height `z` with a defined granularity (`x`, `y`). This feature can be used to improve e.g. coast lines.
 
-
+Basically, the algorithm scans the selected region grid point by grid point and put, whereever it crosses the selected height `z` a new vertex point. To place this new vertex point, 2 methods are available: a linear interpolation between the 2 grid points (with the option `-linear`), this is fast, but might be unprecise. The other method is to scan the area between the 2 grid points pixel by pixel.
 
 ## Options
 
@@ -8,13 +8,14 @@ Sets vertex points at a specific height `z` with a defined granularity (`x`, `y`
 
 * `-findmin`, `-findmax`: 
 * `-setmin`, `-setmax`:
-* `linear`, `onlyintracell`:
+* `-linear`
+* `-onlyintracell`:
 
 ### Values
 
-* `x`, `y`:
-* `z`: 
-* `offsetx`, `offsety`:
+* `-x`, `-y`:
+* `-z`: 
+* `-offsetx`, `-offsety`:
 
 ## Example
 
