@@ -34,6 +34,7 @@ Some of the commands below (marked below with [selection]) work only on a define
 * [SetGrid](wiki/SetGrid)
 * [SetGridBorder](wiki/SetGridBorder)
 * [SetAtGridLine](wiki/SetAtGridLine)
+* [ContourLine](wiki/ContourLine)
 * [SetAlgVertices](wiki/SetAlgVertices): sets Monte-Carlo points based on algorithms
 
 ## Algorithms
