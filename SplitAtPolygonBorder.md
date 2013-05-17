@@ -13,4 +13,4 @@ Splits all triangles at the border of the polygon shape.
 
 ![example](https://lh5.googleusercontent.com/-WnafibPhF3U/UZZmJz7ym2I/AAAAAAAAKbI/VfPpZYKBaxs/s600-no/bunny_lines.jpg)
 
-Do you see the bunny?
+Do you see the bunny? If not, see [here](StencilPolygon)
