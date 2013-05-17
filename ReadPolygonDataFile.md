@@ -18,7 +18,7 @@ where the names in the brackets are the names of the shapes defined by the follo
 * `-scaleX`, `-scaleY`: scaling of the shape
 * `-transX`, `-transY`: transformation
 
-N.b. first the scaling is applied, than the transformation.
+N.b. first the scaling is applied, then the transformation.
 
 
 
