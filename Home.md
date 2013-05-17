@@ -63,7 +63,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [SetFlag](wiki/SetFlag)
 * [QuadIterator](wiki/QuadIterator) [makes a selection]
 
-## Triangle Manipulation
+## Triangle manipulation
 
 * [SplitAt](wiki/SplitAt)
 * [SplitAtGrid](wiki/SplitAtGrid)
