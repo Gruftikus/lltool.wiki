@@ -19,6 +19,10 @@ Basically, the algorithm scans the selected region grid point by grid point and 
 * `-offsetx`, `-offsety`: defines the offset to the grid. Can be used to define "zick-zack"-lines.
 * `-z`: the height of the contour line.
 
+## Global variables 
+
+* `_mindistance`: minimal distance kept to the cell borders and existing vertex points.
+* `_cellsize_x` and `_cellsize_x`: size of the cells (see above).
 
 ## Example
 
