@@ -68,6 +68,14 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [SplitAt](wiki/SplitAt)
 * [SplitAtGrid](wiki/SplitAtGrid)
 
+## Polygon handling
+
+* [ReadPolygonDataFile](wiki/ReadPolygonDataFile)
+* [AddVertexToPolygon](wiki/AddVertexToPolygon)
+* [AddVertexToPolygon](wiki/AddVertexToPolygon)
+* [SplitAtPolygonBorder](wiki/SplitAtPolygonBorder)
+* [StencilPolygon](wiki/StencilPolygon)
+
 ## Acknowledgements
 
 ### Software
