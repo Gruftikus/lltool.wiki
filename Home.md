@@ -70,6 +70,8 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 ## Polygon handling
 
+Polygons are user-defined shapes embedded into the created mesh. They can be used to stencil out shapes.
+
 * [CreatePolygon](wiki/CreatePolygon)
 * [AddVertexToPolygon](wiki/AddVertexToPolygon)
 * [ReadPolygonDataFile](wiki/ReadPolygonDataFile)
