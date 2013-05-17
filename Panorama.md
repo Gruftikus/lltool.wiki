@@ -7,15 +7,17 @@ Used to improve the silhouette seen from a view point.
 ### Values
 
 * `-x`, `-y`: coordinates of the view point (in world units).
+* `-dist`: distance of the end of the seek lines (see sketch below)
+* `-keepout`: minimal distance for maximum search.
+
+## Details
+
+![example](https://lh5.googleusercontent.com/-q7wd1Z1xgSM/UZXhwCz28XI/AAAAAAAAKZ8/u5R1S2DOsTY/w600-no/panorama_sketch.jpg)
 
 ## Global variables 
 
 * `_mindistance`: distance between the silhouette vertex points and minimal distance kept to the cell borders and existing vertex points.
 * `_cellsize_x` and `_cellsize_x`: size of the cells (see above).
-
-## Details
-
-![example](https://lh5.googleusercontent.com/-q7wd1Z1xgSM/UZXhwCz28XI/AAAAAAAAKZ8/u5R1S2DOsTY/w600-no/panorama_sketch.jpg)
 
 ## Example
 
