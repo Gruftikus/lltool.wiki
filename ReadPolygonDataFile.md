@@ -1,4 +1,4 @@
-Like [CreatePolygon](CreatePolygon) and [AddVertexToPolygon](AddVertexToPolygon), ReadPolygonDataFile allows to create polygons and to add vertices. The polygon coordinates are stored in a data file (see [here](Bunny.dat) for an example), which have to following syntax:
+Like [CreatePolygon](CreatePolygon) and [AddVertexToPolygon](AddVertexToPolygon), ReadPolygonDataFile allows to create polygons and to add vertices. The polygon coordinates are stored in a data file (see [here](Bunny.dat) for an example), which have the following syntax:
 
     [name1]
     x1,y1
