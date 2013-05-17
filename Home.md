@@ -7,6 +7,7 @@
 Some of the commands below (marked below with [selection]) work only on a defined part of the map.
 
 * [SelectAll](wiki/SelectAll)
+* [SelectRec](wiki/SelectRec)
 
 ## Map handling and administration
 
