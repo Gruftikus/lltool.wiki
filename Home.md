@@ -63,7 +63,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [SetFlag](wiki/SetFlag)
 * [QuadIterator](wiki/QuadIterator) [makes a selection]
 
-## Triangle manipulation
+## Mesh and triangle manipulation
 
 * [SplitAt](wiki/SplitAt)
 * [SplitAtGrid](wiki/SplitAtGrid)
@@ -72,9 +72,14 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 Polygons are user-defined shapes embedded into the created mesh. They can be used to stencil out shapes. See [polygon page](wiki/Polygons) for details.
 
+Done before the triangulation:
+
 * [CreatePolygon](wiki/CreatePolygon)
 * [AddVertexToPolygon](wiki/AddVertexToPolygon)
 * [ReadPolygonDataFile](wiki/ReadPolygonDataFile)
+
+Done after the triangulation:
+
 * [SplitAtPolygonBorder](wiki/SplitAtPolygonBorder)
 * [StencilPolygon](wiki/StencilPolygon)
 
