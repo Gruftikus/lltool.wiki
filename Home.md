@@ -70,9 +70,9 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 ## Polygon handling
 
+* [CreatePolygon](wiki/CreatePolygon)
+* [AddVertexToPolygon](wiki/AddVertexToPolygon)
 * [ReadPolygonDataFile](wiki/ReadPolygonDataFile)
-* [AddVertexToPolygon](wiki/AddVertexToPolygon)
-* [AddVertexToPolygon](wiki/AddVertexToPolygon)
 * [SplitAtPolygonBorder](wiki/SplitAtPolygonBorder)
 * [StencilPolygon](wiki/StencilPolygon)
 
