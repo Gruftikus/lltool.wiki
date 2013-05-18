@@ -11,4 +11,4 @@ Splits all triangles at the border of the polygon shape, and removes all remaini
     ...
     StencilPolygon -name="Bunny"
 
-![example](https://lh6.googleusercontent.com/-rq-I6DdfNpc/UZZpWfnlJuI/AAAAAAAAKbg/vt1D6RnXvbs/s600-no/bunny_stencil.jpg)
+![example](http://lh6.googleusercontent.com/-rq-I6DdfNpc/UZZpWfnlJuI/AAAAAAAAKbg/vt1D6RnXvbs/s600-no/bunny_stencil.jpg)
