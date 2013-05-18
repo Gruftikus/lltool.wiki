@@ -11,6 +11,6 @@ Splits all triangles at the border of the polygon shape.
     ...
     SplitAtPolygonBorder -name="Bunny"
 
-![example](https://lh5.googleusercontent.com/-WnafibPhF3U/UZZmJz7ym2I/AAAAAAAAKbI/VfPpZYKBaxs/s600-no/bunny_lines.jpg)
+![example](http://lh5.googleusercontent.com/-WnafibPhF3U/UZZmJz7ym2I/AAAAAAAAKbI/VfPpZYKBaxs/s600-no/bunny_lines.jpg)
 
-Do you see the bunny? If not, see [here](StencilPolygon)
+Do you see the bunny? If not, take a look [here](StencilPolygon)
