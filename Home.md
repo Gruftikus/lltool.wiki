@@ -14,11 +14,12 @@ Some of the commands below (marked below with [selection]) work only on a define
 * [`CreateMap`](wiki/CreateMap)
 * [`CreateNormalMap`](wiki/CreateNormalMap) [selection]
 * [`ExportMap`](wiki/ExportMap) [selection]
-* `CopyMap` [todo]
+* [`CopyMap`](wiki/ExportMap) [entire map]
 * `MoveMap` [todo]
 * `AddMap` [todo]
 * `SubstractMap` [todo]
 * `DeleteMap` [todo]
+* `MergeMap` [todo]
 
 ## Map manipulation
 
@@ -27,6 +28,7 @@ Some of the commands below (marked below with [selection]) work only on a define
 * [`Filter`](wiki/Filter) [entire map]
 * [`MakeDerivatives`](wiki/MakeDerivatives) [entire map]
 * [`DiamondSquare`](wiki/DiamondSquare)
+* [`ScaleMap`](wiki/ScaleMap) [entire map]
 
 ## Vertex placement
 
