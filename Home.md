@@ -70,7 +70,9 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 ## Mesh and triangle manipulation
 
 * [`SplitAt`](wiki/SplitAt)
+* [`SplitBetween`](wiki/SplitBetween)
 * [`SplitAtGrid`](wiki/SplitAtGrid)
+
 
 ## Polygon handling
 
