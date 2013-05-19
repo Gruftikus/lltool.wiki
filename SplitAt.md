@@ -6,5 +6,6 @@ Splits the triangles at a x- and/or y-line.
 
 * `-x`, `-y`: position of x (for splitting along y), or y (for splitting along x).
 
-## Example
+## Related Commands
 
+See also [SplitAtGrid](SplitAtGrid).
