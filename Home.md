@@ -72,7 +72,9 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [`SplitAt`](wiki/SplitAt)
 * [`SplitBetween`](wiki/SplitBetween)
 * [`SplitAtGrid`](wiki/SplitAtGrid)
-
+* [`InactivateAllVertices`](wiki/InactivateAllVertices)
+* [`ActivateVisibleVertices`](wiki/ActivateVisibleVertices)
+* [`RemoveInactiveTriangles`](wiki/RemoveInactiveTriangles)
 
 ## Polygon handling
 
