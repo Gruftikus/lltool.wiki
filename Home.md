@@ -6,71 +6,71 @@
 
 Some of the commands below (marked below with [selection]) work only on a defined part of the map.
 
-* [SelectAll](wiki/SelectAll)
-* [SelectRec](wiki/SelectRec)
+* [`SelectAll`](wiki/SelectAll)
+* [`SelectRec`](wiki/SelectRec)
 
 ## Map handling and administration
 
-* [CreateMap](wiki/CreateMap)
-* [CreateNormalMap](wiki/CreateNormalMap) [selection]
-* [ExportMap](wiki/ExportMap) [selection]
-* CopyMap [todo]
-* MoveMap [todo]
-* AddMap [todo]
-* SubstractMap [todo]
-* DeleteMap [todo]
+* [`CreateMap`](wiki/CreateMap)
+* [`CreateNormalMap`](wiki/CreateNormalMap) [selection]
+* [`ExportMap`](wiki/ExportMap) [selection]
+* `CopyMap` [todo]
+* `MoveMap` [todo]
+* `AddMap` [todo]
+* `SubstractMap` [todo]
+* `DeleteMap` [todo]
 
 ## Map manipulation
 
-* [SetHeight](wiki/SetHeight) [selection]
-* [FillColorMap](wiki/FillColorMap) [entire map]
-* [Filter](wiki/Filter) [entire map]
-* [MakeDerivatives](wiki/MakeDerivatives) [entire map]
-* [DiamondSquare](wiki/DiamondSquare)
+* [`SetHeight`](wiki/SetHeight) [selection]
+* [`FillColorMap`](wiki/FillColorMap) [entire map]
+* [`Filter`](wiki/Filter) [entire map]
+* [`MakeDerivatives`](wiki/MakeDerivatives) [entire map]
+* [`DiamondSquare`](wiki/DiamondSquare)
 
 ## Vertex placement
 
-* [SetVertex](wiki/SetVertex)
-* [ReadDataFile](wiki/ReadDataFile)
-* [SetGrid](wiki/SetGrid)
-* [SetGridBorder](wiki/SetGridBorder)
-* [SetAtGridLine](wiki/SetAtGridLine)
-* [ContourLine](wiki/ContourLine)
-* [Panorama](wiki/Panorama)
-* [SetAlgVertices](wiki/SetAlgVertices): sets Monte-Carlo points based on algorithms
+* [`SetVertex`](wiki/SetVertex)
+* [`ReadDataFile`](wiki/ReadDataFile)
+* [`SetGrid`](wiki/SetGrid)
+* [`SetGridBorder`](wiki/SetGridBorder)
+* [`SetAtGridLine`](wiki/SetAtGridLine)
+* [`ContourLine`](wiki/ContourLine)
+* [`Panorama`](wiki/Panorama)
+* [`SetAlgVertices`](wiki/SetAlgVertices): sets Monte-Carlo points based on algorithms
 
 ## Algorithms
 
 Create algorithm chains:
 
-* [CreateAlgCollection](wiki/CreateAlgCollection)
+* [`CreateAlgCollection`](wiki/CreateAlgCollection)
 
 The common options (`-add`, `-multiply` and `-alg`) and the calculation of values of chained algorithms are explained on the [basic algorithm page](wiki/Algorithm Basics)
 
-* [AlgConst](wiki/AlgConst)
-* [AlgLayer](wiki/AlgLayer)
-* [AlgLinear](wiki/AlgLinear)
-* [AlgRadial](wiki/AlgRadial)
-* [AlgFirstOrder](wiki/AlgFirstOrder)
-* [AlgSecondOrder](wiki/AlgSecondOrder)
-* [AlgPeakFinder](wiki/AlgPeakFinder)
-* [AlgEquation](wiki/AlgEquation) [M$ version only]
+* [`AlgConst`](wiki/AlgConst)
+* [`AlgLayer`](wiki/AlgLayer)
+* [`AlgLinear`](wiki/AlgLinear)
+* [`AlgRadial`](wiki/AlgRadial)
+* [`AlgFirstOrder`](wiki/AlgFirstOrder)
+* [`AlgSecondOrder`](wiki/AlgSecondOrder)
+* [`AlgPeakFinder`](wiki/AlgPeakFinder)
+* [`AlgEquation`](wiki/AlgEquation) [M$ version only]
 
 See also the [comparison of different algorithms](wiki/Comparisons of algorithms).
 
 ## Iterators
 
-* [SetFlag](wiki/SetFlag)
-* [QuadIterator](wiki/QuadIterator) [makes a selection]
+* [`SetFlag`](wiki/SetFlag)
+* [`QuadIterator`](wiki/QuadIterator) [makes a selection]
 
 ## Triangulation
 
-* [MakeTriangulation]: makes a Delaunay triangulation.
+* `MakeTriangulation`: makes a Delaunay triangulation. Frezzes most of the vertex commands, and opens the possibility to modify and export the mesh.
 
 ## Mesh and triangle manipulation
 
-* [SplitAt](wiki/SplitAt)
-* [SplitAtGrid](wiki/SplitAtGrid)
+* [`SplitAt`](wiki/SplitAt)
+* [`SplitAtGrid`](wiki/SplitAtGrid)
 
 ## Polygon handling
 
@@ -78,14 +78,14 @@ Polygons are user-defined shapes embedded into the created mesh. They can be use
 
 Done before the triangulation:
 
-* [CreatePolygon](wiki/CreatePolygon)
-* [AddVertexToPolygon](wiki/AddVertexToPolygon)
-* [ReadPolygonDataFile](wiki/ReadPolygonDataFile)
+* [`CreatePolygon`](wiki/CreatePolygon)
+* [`AddVertexToPolygon`](wiki/AddVertexToPolygon)
+* [`ReadPolygonDataFile`](wiki/ReadPolygonDataFile)
 
 Done after the triangulation:
 
-* [SplitAtPolygonBorder](wiki/SplitAtPolygonBorder)
-* [StencilPolygon](wiki/StencilPolygon)
+* [`SplitAtPolygonBorder`](wiki/SplitAtPolygonBorder)
+* [`StencilPolygon`](wiki/StencilPolygon)
 
 ## Acknowledgements
 
