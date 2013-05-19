@@ -72,9 +72,9 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [`SplitAt`](wiki/SplitAt)
 * [`SplitBetween`](wiki/SplitBetween)
 * [`SplitAtGrid`](wiki/SplitAtGrid)
-* [`InactivateAllVertices`](wiki/InactivateAllVertices)
-* [`ActivateVisibleVertices`](wiki/ActivateVisibleVertices)
-* [`RemoveInactiveTriangles`](wiki/RemoveInactiveTriangles)
+* `InactivateAllVertices`: diables all vertices
+* [`ActivateVisibleVertices`](wiki/ActivateVisibleVertices): re-activates only the visible vertices.
+* `RemoveInactiveTriangles`: removes the triangles which have only deactivated vertices.
 
 ## Polygon handling
 
