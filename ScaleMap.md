@@ -28,3 +28,4 @@ Scales the entire map using various filters as provided by [imageresampler](http
   * "quadratic_interp"
   * "quadratic_approx"
   * "quadratic_mix"
+* `-gamma`: gamma correction of the source.
