@@ -5,6 +5,7 @@ Creates a map and allocates the required memory
 ### Boolean
 
 * `-even`: the grid of the map is defined to be even (if not defined, the map is uneven)
+* `-rgb`: makes a color map.
 
 ### Values
 
@@ -18,4 +19,3 @@ Creates a map and allocates the required memory
 The following example creates a heightmap with a size of 10x10 pixels:
 
     CreateMap -widthx=10 -widthy=10 -x1=-10000.0 -y1=-10000.0 -x2=10000.0 -y2=10000.0 -zscale=1
-
