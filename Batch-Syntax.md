@@ -32,13 +32,24 @@ Flags can be defined (and changed by the command [SetFlag](SetFlag)):
 
     SetFlag -name=flag1 -value=blabla
 
-Flags (as variables) can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. 
+Flags (as variables) can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. Therefore, to use a real `$`, it must be preceded by a backslash: `\$`.
+
+Example:
+
+    Echo -text=$flag1
+
+Flags can be used in boolean options of commands, like:
+
+    SetFlag -name=myopt -value="-rgb"
+    ImportMap -filename="source.bmp" $myopt
+
+(N.b. that does not work with options requiring a value)
 
 To unselect a flag, one can use:
 
     SetFlag -name=flag1 -unselect
 
-Therefore, to use a real `$`, it must be preceded by a backslash: `\$`.
+
 
 ## Iterators
 
