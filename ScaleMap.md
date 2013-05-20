@@ -2,6 +2,10 @@ Scales the entire map using various filters as provided by [imageresampler](http
 
 ## Options
 
+### Boolean
+
+* `-rgb`: forces scaling like a color map.
+
 ### Values
 
 * `-map` (optional, default=`_heightmap`): the source map.
