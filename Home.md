@@ -93,6 +93,10 @@ Done after the triangulation:
 * [`SplitAtPolygonBorder`](wiki/SplitAtPolygonBorder)
 * [`StencilPolygon`](wiki/StencilPolygon)
 
+## Mesh exports
+
+* [`ExportMeshToObj`](wiki/ExportMeshToObj)
+
 ## Acknowledgements
 
 ### Software
