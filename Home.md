@@ -96,6 +96,8 @@ Done after the triangulation:
 ## Mesh exports
 
 * [`ExportMeshToObj`](wiki/ExportMeshToObj)
+* [`ExportMeshToVRML`](wiki/ExportMeshToVRML)
+* [`ExportMeshToPs`](wiki/ExportMeshToPs)
 
 ## Acknowledgements
 
