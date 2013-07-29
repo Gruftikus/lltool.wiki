@@ -109,6 +109,8 @@ Done after the triangulation:
 
 [imageresampler](https://code.google.com/p/imageresampler/), a C++ class for separable filtering 2D image resampling by Rich Geldreich.
 
+[crunch/crnlib](https://code.google.com/p/crunch/), for dds file generation.
+
 ### Tools
 
 [Mesh Viewer](http://mview.sourceforge.net/) by Helmut Cantzler
