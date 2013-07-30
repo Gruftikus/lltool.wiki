@@ -14,6 +14,7 @@ Some of the commands below (marked below with [selection]) work only on a define
 * [`CreateMap`](wiki/CreateMap)
 * [`CreateNormalMap`](wiki/CreateNormalMap) [selection]
 * [`ExportMap`](wiki/ExportMap) [selection]
+* [`ExportMapToDDS`](wiki/ExportMapToDDS) [selection]
 * [`CopyMap`](wiki/CopyMap) [selection]
 * `MoveMap` [todo]
 * `AddMap` [todo]
