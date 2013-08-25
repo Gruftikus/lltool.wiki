@@ -79,6 +79,11 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [`ActivateVisibleVertices`](wiki/ActivateVisibleVertices): re-activates only the visible vertices.
 * `RemoveInactiveTriangles`: removes the triangles which have only deactivated vertices.
 
+## Discontinuities
+
+* [`AddDiscontinuityLine`](wiki/AddDiscontinuityLine)
+* [`AddDiscontinuityGrid`](wiki/AddDiscontinuityGrid)
+
 ## Polygon handling
 
 Polygons are user-defined shapes embedded into the created mesh. They can be used to stencil out shapes. See [polygon page](wiki/Polygons) for details.
