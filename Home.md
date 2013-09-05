@@ -69,6 +69,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 ## Triangulation
 
 * `MakeTriangulation`: makes a Delaunay triangulation. Frezzes most of the vertex commands, and opens the possibility to modify and export the mesh.
+* `RemoveTriangulation`: removes the triangulation.
 
 ## Mesh and triangle manipulation
 
