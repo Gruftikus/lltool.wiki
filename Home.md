@@ -43,7 +43,7 @@ Some of the commands below (marked below with [selection]) work only on a define
 * [`SetAlgVertices`](wiki/SetAlgVertices): sets Monte-Carlo points based on algorithms
 * `InactivateAllVertices`: diables all vertices in [selection]
 * [`ActivateFractionOfVertices`](wiki/ActivateFractionOfVertices)
-* [`RemoveInactiveVertices`](wiki/RemoveInactiveVertices)
+* `RemoveInactiveVertices`: removes the inactive vertices.
 
 ## Algorithms
 
