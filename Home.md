@@ -41,6 +41,9 @@ Some of the commands below (marked below with [selection]) work only on a define
 * [`ContourLine`](wiki/ContourLine)
 * [`Panorama`](wiki/Panorama)
 * [`SetAlgVertices`](wiki/SetAlgVertices): sets Monte-Carlo points based on algorithms
+* `InactivateAllVertices`: diables all vertices in [selection]
+* [`ActivateFractionOfVertices`](wiki/ActivateFractionOfVertices)
+* [`RemoveInactiveVertices`](wiki/RemoveInactiveVertices)
 
 ## Algorithms
 
@@ -76,7 +79,6 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [`SplitAt`](wiki/SplitAt)
 * [`SplitBetween`](wiki/SplitBetween)
 * [`SplitAtGrid`](wiki/SplitAtGrid)
-* `InactivateAllVertices`: diables all vertices
 * [`ActivateVisibleVertices`](wiki/ActivateVisibleVertices): re-activates only the visible vertices.
 * `RemoveInactiveTriangles`: removes the triangles which have only deactivated vertices.
 
