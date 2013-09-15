@@ -10,6 +10,7 @@ Scales the entire map using various filters as provided by [imageresampler](http
 
 * `-map` (optional, default=`_heightmap`): the source map.
 * `-name` (optional): the target map. If not set, the source map is replaced.
+* `-sizeX`, `-sizeY` (optional): the new size (or use `-factor`)
 * `-factor`: the scaling factor.
 * `-filter`, one of these filters:
   * "box"
