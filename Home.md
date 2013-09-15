@@ -13,6 +13,8 @@ Some of the commands below (marked below with [selection]) work only on a define
 
 * [`CreateMap`](wiki/CreateMap)
 * [`CreateNormalMap`](wiki/CreateNormalMap) [selection]
+* [`ImportMap`](wiki/ImportMap)
+* [`ImportMapFromDDS`](wiki/ImportMapFromDDS)
 * [`ExportMap`](wiki/ExportMap) [selection]
 * [`ExportMapToDDS`](wiki/ExportMapToDDS) [selection]
 * [`CopyMap`](wiki/CopyMap) [selection]
