@@ -6,6 +6,7 @@ Imports a map from dds file and allocates the required memory
 
 * `-even`: the grid of the map is defined to be even (if not defined, the map is uneven).
 * `-replacemap`: Replaces the map, if already existing.
+* `-nogeometry`: No geometry is created (no quad list, no points, no triangles, etc.). This map cannot be used for mesh production.
 
 ### Values
 
