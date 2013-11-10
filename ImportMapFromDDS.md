@@ -4,7 +4,8 @@ Imports a map from dds file and allocates the required memory
 
 ### Boolean
 
-* `-even`: the grid of the map is defined to be even (if not defined, the map is uneven)
+* `-even`: the grid of the map is defined to be even (if not defined, the map is uneven).
+* `-replacemap`: Replaces the map, if already existing.
 
 ### Values
 
