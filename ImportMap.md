@@ -7,6 +7,7 @@ Imports a map from a bitmap file and allocates the required memory
 * `-even`: the grid of the map is defined to be even (if not defined, the map is uneven)
 * `-rgb`: makes a color map (otherwise it imports a heightmap)
 * `-replacemap`: Replaces the map, if already existing.
+* `-nogeometry`: No geometry is created (no quad list, no points, no triangles, etc.). This map cannot be used for mesh production.
 
 ### Values
 
