@@ -10,7 +10,9 @@ Unselects, set or changes flags or global variables.
 ### Values
 
 * `-name`: the name of the flag
-* `-value` [optional]: the value of the flag. If not used, the flag is used on boolean mode only.
+* `-value` [optional]: the value of the flag. If not used, the flag is used in boolean mode only.
+* `-replace` [optional]: Searches for a replacement string...
+* `-with` [optional]: ...and replaces all occurences with this value
 
 ## `SetFlag` in iterator mode
 
