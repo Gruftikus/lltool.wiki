@@ -70,6 +70,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 * [`SetFlag`](wiki/SetFlag)
 * [`QuadIterator`](wiki/QuadIterator) [makes a selection]
+* [`FileIterator`](wiki/FileIterator)
 
 ## Triangulation
 
@@ -109,6 +110,10 @@ Done after the triangulation:
 * [`ExportMeshToObj`](wiki/ExportMeshToObj)
 * [`ExportMeshToVRML`](wiki/ExportMeshToVRML)
 * [`ExportMeshToPs`](wiki/ExportMeshToPs)
+
+## Misc
+
+* [`MkDir`](wiki/MkDir)
 
 ## Acknowledgements
 
