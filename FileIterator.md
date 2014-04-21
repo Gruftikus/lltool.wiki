@@ -9,7 +9,7 @@ Iterates over files
 ### Values
 
 * `-pattern`: filename pattern using "Windows style"
-* `-regexp`: filename pattern using [regular expressions](http://msdn.microsoft.com/en-us/library/bb982727.aspx)
+* `-regex`: filename pattern using [regular expressions](http://msdn.microsoft.com/en-us/library/bb982727.aspx)
 
 NB.: if both are defined, the pattern is applied first.
 
