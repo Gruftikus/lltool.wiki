@@ -15,5 +15,7 @@ Places automatically a number of vertex points in the selected region by using t
 
 ## Global variables 
 
+* `_cellsize_x`, `_cellsize_y`: the cellsize grid. 
 * `_mindistance`: minimal distance between 2 vertices which will not fall below.
-* `_cellsize_x`, `_cellsize_y`: the cellsize grid. If the variable is positive, `_mindistance` will be kept also for the grid lines of the defined cells.
+* `_mindistance_grid`: minimal distance to the cell grid.
+* `_density_threshold` [default=95]: Maximal density (=space used by the `_mindistance` keepout area) of the vertex points in percent
