@@ -9,6 +9,7 @@ Basically, the algorithm scans the selected region grid point by grid point and 
 ### Boolean
 
 * `-findmin`, `-findmax`: Finds the absolute minimum between 2 contour points. Helps to prevent the "shallow water" problem, i.e. flat triangles directly connecting opposite coast lines.
+* `-minmaxgrid`: the granularity step for the min/max search in map point units.
 * `-onlyintracell`: Use `-findmin` and `-findmax` only if one stays in one single cell. Both `_cellsize_x` and `_cellsize_x` must be defined in this case.
 * `-setmin`, `-setmax`: sets also the corresponding grid points if below (above) `z`.
 * `-linear`: see above.
