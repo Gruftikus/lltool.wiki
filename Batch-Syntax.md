@@ -4,7 +4,9 @@ The batch file is structured in sections, marked in squared brackets:
 
     [sectionname]
 
-The part which is read by lltool is by default marked with [lltool]. This can be changed by the command line (option: TODO). 
+The part which is read by lltool is by default marked with [lltool]. This can be changed by the command line, i.e.:
+
+    lltool [other_section] filename.mpb
 
 Sections are followed by a list of commands. Each command might be followed by options. Each option starts with “-” and is optionally assigned to a value with “=”. The value itself can be included in quotation marks, this must be done if the value includes spaces (like `-name=”a b c”`).
 
@@ -15,6 +17,10 @@ The batch file syntax supports flags, which can be used to control the runtime b
 Flags can be defined (and changed by the command [SetFlag](SetFlag)):
 
     SetFlag -name=flag1 -value=blabla
+
+or with the command line:
+
+    lltool flag1=blabla filename.mpb
 
 Flags (as variables) can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. Therefore, to use a real `$`, it must be preceded by a backslash: `\$`.
 
