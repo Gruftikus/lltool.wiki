@@ -35,7 +35,12 @@ To unselect a flag, one can use:
 
 ## Calculations (Win-Version only)
 
-Calculations can be done with `$(...)`. The expression inside the bracket is evaluated using the same syntax like [equation algorithms](AlgEquation).
+Calculations can be done with `$(...)`. The expression inside the bracket is evaluated using the same syntax like [equation algorithms](AlgEquation). The output format of the result can be controlled with the variable `_flag_format` which has the same syntax like the [format specifier](http://www.cplusplus.com/reference/cstdio/printf/) in C.
+
+Example:
+
+    SetFlag -name=_flag_format -value="02.0"
+    ExportMap -filename="$_worldspace_id.$($_quad_x * 32).$(32 * $_quad_y).32.bmp"
 
 ## Conditions
 
