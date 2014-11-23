@@ -8,9 +8,32 @@ The part which is read by lltool is by default marked with [lltool]. This can be
 
 Sections are followed by a list of commands. Each command might be followed by options. Each option starts with “-” and is optionally assigned to a value with “=”. The value itself can be included in quotation marks, this must be done if the value includes spaces (like `-name=”a b c”`).
 
-## Conditions
+## Flags and Variables
 
-The batch file syntax supports flags, which can be used to control the runtime behavior of the batch execution. The flags can be defined in the lltool command line with the -f argument. If values are assigned to flags, they can be used as global variables.
+The batch file syntax supports flags, which can be used to control the runtime behavior of the batch execution. The flags can be defined either in the lltool command line or inside the script. If a values is assigned to a flag, it works as a variable.
+
+Flags can be defined (and changed by the command [SetFlag](SetFlag)):
+
+    SetFlag -name=flag1 -value=blabla
+
+Flags (as variables) can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. Therefore, to use a real `$`, it must be preceded by a backslash: `\$`.
+
+Example:
+
+    Echo -text=$flag1
+
+Flags can be used in *boolean* options of other commands, like:
+
+    SetFlag -name=myopt -value="-rgb"
+    ImportMap -filename="source.bmp" $myopt
+
+(N.b. that does not work with options requiring a value)
+
+To unselect a flag, one can use:
+
+    SetFlag -name=flag1 -unselect
+
+## Conditions
 
 Each command might be preceded by a test on a flag condition, which is invoked by an “@” followed by the flag itself. A simple test on the validity of a flag is:
 
@@ -28,33 +51,14 @@ Flags can be combined, like:
 
     @flag1 @flag2 .....
 
-Flags can be defined (and changed by the command [SetFlag](SetFlag)):
+## Blocks
 
-    SetFlag -name=flag1 -value=blabla
+Commands can be nested in curly brackets (like in C or C++). Example:
 
-Flags (as variables) can also be used in commands: a flag with the name `flag1` can be used with a `$` (like in a unix shell script) to replace the text by the value of the flag. E.g. `$flag1` will be exchanged by the value of the flag, in our case `blabla`. Therefore, to use a real `$`, it must be preceded by a backslash: `\$`.
-
-Example:
-
-    Echo -text=$flag1
-
-Flags can be used in boolean options of commands, like:
-
-    SetFlag -name=myopt -value="-rgb"
-    ImportMap -filename="source.bmp" $myopt
-
-(N.b. that does not work with options requiring a value)
-
-To unselect a flag, one can use:
-
-    SetFlag -name=flag1 -unselect
-
-
+    @flag1 {
+         "other commands"
+    }   
 
 ## Iterators
 
 Some of the commands work as iterators, which means that the command (or block) after is executed multiple times. This feature is used to form loops (e.g. looping over quads or regions of the map)
-
-## Blocks
-
-Commands can be nested in curly brackets (like in C or C++).
