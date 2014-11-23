@@ -33,6 +33,10 @@ To unselect a flag, one can use:
 
     SetFlag -name=flag1 -unselect
 
+## Calculations (Win-Version only)
+
+Calculations can be done with `$(...)`. The expression inside the bracket is evaluated using the same syntax like [AlgEquation](equations)
+
 ## Conditions
 
 Each command might be preceded by a test on a flag condition, which is invoked by an “@” followed by the flag itself. A simple test on the validity of a flag is:
