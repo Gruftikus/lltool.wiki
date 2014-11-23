@@ -35,7 +35,7 @@ To unselect a flag, one can use:
 
 ## Calculations (Win-Version only)
 
-Calculations can be done with `$(...)`. The expression inside the bracket is evaluated using the same syntax like [AlgEquation](equations)
+Calculations can be done with `$(...)`. The expression inside the bracket is evaluated using the same syntax like [equation algorithms](AlgEquation).
 
 ## Conditions
 
