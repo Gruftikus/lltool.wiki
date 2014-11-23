@@ -10,5 +10,6 @@ Exports the mesh of the `-map` to an obj file.
 
 * `-filename`: name of the mesh file.
 * `-mtlfilename`: name of the mtl file (to store the texture, _not for inherited commands_)
-* `-texname`: name of the texture.
+* `-texname`: filename of the texture.
+* `-texmap`: name of the texture map (optional, but required if the texture coordinated differ from the current selection).
 * `-transx`, `-transy`, `-transz`: makes the linear transformation of the world coordinate system.
