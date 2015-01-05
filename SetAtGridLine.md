@@ -1,5 +1,5 @@
-Acts as a "wall remover" for cell-based LOD systems. Cell border lines are iterative sub-divided
-until the maximal height difference falls below a defined value.
+Acts as a "wall remover" for cell-based LOD systems. Cell border lines are iteratively sub-divided
+until the maximal height difference falls below a defined value (`-max`).
 
 ## Options
 
