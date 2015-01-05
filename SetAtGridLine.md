@@ -7,7 +7,7 @@ until the maximal height difference falls below a defined value (`-max`).
 
 * `-x`, `-y`: grid distance
 * `-max`: maximal height which is acceptable unless a new node point is set.
-* `-zmin`: minimal height for node additions.
+* `-zmin`: minimal height for node additions. The algorithm is switched off below `-zmin`.
 
 ## Global variables 
 
