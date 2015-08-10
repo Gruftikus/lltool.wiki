@@ -114,6 +114,7 @@ Done after the triangulation:
 ## Misc
 
 * [`MkDir`](wiki/MkDir)
+* [`CopyFile`](wiki/CopyFile)
 
 ## Acknowledgements
 
