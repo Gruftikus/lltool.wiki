@@ -5,7 +5,8 @@ Sets vertices at a defined grid.
 ### Values
 
 * `-map` [optional, default=`_heightmap`]: name of the map.
-* `-x`, `-y`: 
+* `-x`, `-y`: the grid distance
+* `-stepx`, `-stepy` [optional]: smaller step size between the basic grid points (generating grid lines)
 
 ## Global variables 
 
