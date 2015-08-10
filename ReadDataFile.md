@@ -2,6 +2,11 @@ Reads vertex points from a data file.
 
 ## Options
 
+### Boolean
+
+* `-keepdistancegrid`: skips vertex file which are too close to the cell grid (uses `_mindistancegrid`)
+
+
 ### Values
 
 * `-map` [optional, default=`_heightmap`]: name of the map
