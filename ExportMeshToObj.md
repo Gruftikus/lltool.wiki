@@ -14,3 +14,4 @@ Exports the mesh of the `-map` to an obj file.
 * `-texname`: filename of the texture.
 * `-texmap`: name of the texture map (optional, but required if the texture coordinated differ from the current selection).
 * `-transx`, `-transy`, `-transz`: makes the linear transformation of the world coordinate system.
+* `-scale`: scales the mesh before exporting (scaling is done prior to transformation)
