@@ -5,6 +5,7 @@ Exports the mesh of the `-map` to an obj file.
 ### Boolean
 
 * `-createpedestals`: adds pedestal wall around the mesh border.
+* `-flipu`, `-flipv`: flips the u,v coordinates
 
 ### Values
 
