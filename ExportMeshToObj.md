@@ -6,6 +6,7 @@ Exports the mesh of the `-map` to an obj file.
 
 * `-createpedestals`: adds pedestal wall around the mesh border.
 * `-flipu`, `-flipv`: flips the u,v coordinates
+* `-sort`: sort triangles according to cells (first y-, then x- direction)
 
 ### Values
 
