@@ -7,6 +7,7 @@ Flattens the selected map `-map`.
 * `-MakeDerivatives`: create the derivative maps for the filtered map. See also [MakeDerivatives](MakeDerivatives)
 * `-use16bit`: uses 16 bit numbers (quasi-shorts with a dynamic range of -122880 to 122880) instead of 32 bit floats for the filtered derivative maps.
 * `-overwrite`: overwrites the original map
+* `-rgb`: Scales an rgb(alpha) map (each color is scaled independently)
 
 ### Values
 
