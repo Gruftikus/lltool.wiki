@@ -21,7 +21,7 @@ Some of the commands below (marked below with [selection]) work only on a define
 * `MoveMap` [todo]
 * `AddMap` [todo]
 * `SubstractMap` [todo]
-* `DeleteMap` [todo]
+* [`DeleteMap`](wiki/DeleteMap)
 * `MergeMap` [todo]
 
 ## Map manipulation
@@ -115,6 +115,7 @@ Done after the triangulation:
 
 * [`MkDir`](wiki/MkDir)
 * [`CopyFile`](wiki/CopyFile)
+* [`MatchRegEx`](wiki/MatchRegEx)
 
 ## Acknowledgements
 
