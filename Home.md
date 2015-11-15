@@ -70,6 +70,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 
 * [`SetFlag`](wiki/SetFlag)
 * [`QuadIterator`](wiki/QuadIterator) [makes a selection]
+* [`CellIterator`](wiki/CellIterator) [works on selection, makes a new selection]
 * [`FileIterator`](wiki/FileIterator)
 
 ## Triangulation
