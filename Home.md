@@ -82,6 +82,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 ## Mesh and triangle manipulation
 
 * [`SplitAt`](wiki/SplitAt)
+* [`SplitAtZ`](wiki/SplitAtZ) [selection]
 * [`SplitBetween`](wiki/SplitBetween)
 * [`SplitAtGrid`](wiki/SplitAtGrid)
 * [`ActivateVisibleVertices`](wiki/ActivateVisibleVertices): re-activates only the visible vertices.
