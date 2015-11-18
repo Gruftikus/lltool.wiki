@@ -27,6 +27,7 @@ Some of the commands below (marked below with [selection]) work only on a define
 ## Map manipulation
 
 * [`SetHeight`](wiki/SetHeight) [selection]
+* [`GetHeight`](wiki/GetHeight)
 * [`FillColorMap`](wiki/FillColorMap) [entire map]
 * [`Filter`](wiki/Filter) [entire map]
 * [`MakeDerivatives`](wiki/MakeDerivatives) [entire map]
