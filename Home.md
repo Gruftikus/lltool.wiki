@@ -87,7 +87,7 @@ See also the [comparison of different algorithms](wiki/Comparisons of algorithms
 * [`SplitAtGrid`](wiki/SplitAtGrid)
 * [`ActivateVisibleVertices`](wiki/ActivateVisibleVertices): re-activates only the visible vertices.
 * `RemoveInactiveTriangles`: removes the triangles which have only deactivated vertices.
-* [`SortTriangles`(wiki/SortTriangles)
+* [`SortTriangles`](wiki/SortTriangles)
 
 ## Discontinuities
 
