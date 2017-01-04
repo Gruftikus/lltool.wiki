@@ -6,9 +6,15 @@ For common option see the [basic algorithm page](Algorithm Basics).
 
 ## Options
 
+### Boolean
+
+* `-red`, `-blue`, `-green`: if used together with the map-option, only the selected colors are taken as the z-value
+
 ### Values
 
 * `-equation`: the equation defined as a string.
+* `-map`: if used, the value `z` is taken from the map at the (x,y)-position
+* `-zmin`, `-zmax`: if used together with the map-option, the resulting value is restricted to these boundaries
 
 ## Examples
 
