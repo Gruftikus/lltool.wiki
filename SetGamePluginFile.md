@@ -5,4 +5,4 @@ Defines the location of the plugin file (for mpgui_autoload.mpb).
 ### Boolean
 
 * `-n`: Game number
-* `-value`: The filename to the plugin file (can use $_appdata)
+* `-value`: The filename of the plugin file (can use $_appdata)
